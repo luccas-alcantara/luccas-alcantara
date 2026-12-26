@@ -1,16 +1,26 @@
-## Hi there 👋
+### Olá, me chamo Luccas Alcantara 👋
 
-<!--
-**luccas-alcantara/luccas-alcantara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Fullstack orientado a produto, focado em transformar problemas reais em aplicações web completas, do planejamento e código até o deploy em produção.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎯 Foco Atual
+- Construindo aplicações web fullstack com **TypeScript**, **React / Next.js** e **Node.js**.
+- Estruturando projetos com padrões de mercado: arquitetura limpa, testes automatizados, containerização com **Docker** e banco de dados **PostgreSQL**.
+- Explorando integrações práticas com **APIs de IA (LLMs)** aplicadas a produto.
+
+---
+
+### 🛠️ Stack & Ferramentas
+
+**Core**
+`TypeScript` · `React` · `Next.js` · `Node.js` · `REST APIs`
+
+**Dados, Infra & Qualidade**
+`PostgreSQL` · `Docker` · `Git & GitHub Actions` · `Automated Testing` · `LLM APIs`
+
+---
+
+### 📫 Contato
+- **LinkedIn:** [linkedin.com/in/luccas-alcantara](https://linkedin.com/in/luccas-alcantara)
+- **E-mail:** luccasf.alcantara@gmail.com
